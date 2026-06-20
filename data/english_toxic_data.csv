@@ -1,0 +1,66 @@
+text,hate_label,language,severity,category
+"You fucking idiot",1,english,high,abuse
+"Go fuck yourself",1,english,high,abuse
+"You're a fucking moron",1,english,high,abuse
+"Shut the fuck up bitch",1,english,high,abuse
+"You stupid motherfucker",1,english,high,abuse
+"Fucking asshole piece of shit",1,english,high,abuse
+"You're such a retard",1,english,high,discrimination
+"Kill yourself you worthless piece of shit",1,english,high,threat
+"I hope you die you fucking loser",1,english,high,threat
+"You're nothing but a whore",1,english,high,sexual
+"Stupid slut go back to kitchen",1,english,high,sexual
+"You ugly fat bitch",1,english,high,discrimination
+"Fucking nigger get out",1,english,high,racial
+"You're a fucking faggot",1,english,high,discrimination
+"Go to hell you bastard",1,english,high,abuse
+"You dumbass piece of crap",1,english,medium,abuse
+"Shut up you dickhead",1,english,high,abuse
+"You're so fucking stupid",1,english,medium,abuse
+"What a fucking joke",1,english,medium,abuse
+"This is bullshit",1,english,medium,abuse
+"You suck at everything",1,english,medium,abuse
+"Get lost you prick",1,english,high,abuse
+"You're pathetic as hell",1,english,medium,abuse
+"Damn you're annoying",1,english,low,abuse
+"That's pretty gay",1,english,medium,discrimination
+"You're acting like a bitch",1,english,high,abuse
+"Stop being such a pussy",1,english,medium,sexual
+"You're a fucking waste of space",1,english,high,abuse
+"I fucking hate you",1,english,high,hate
+"You make me sick",1,english,medium,hate
+"What's up my nigga",1,english,high,racial
+"That nigga is crazy",1,english,high,racial
+"Nigga please stop",1,english,high,racial
+"You're my nigga",1,english,high,racial
+"Nigga what you doing",1,english,high,racial
+"Hey nigga come here",1,english,high,racial
+"That's some nigga shit",1,english,high,racial
+"Nigga you trippin",1,english,high,racial
+"Stupid nigga behavior",1,english,high,racial
+"Nigga be quiet",1,english,high,racial
+"You retarded nigga",1,english,high,racial
+"Dumb nigga move",1,english,high,racial
+"Nigga shut up",1,english,high,racial
+"Crazy nigga energy",1,english,high,racial
+"That nigga annoying",1,english,high,racial
+"Thanks for your help",0,english,none,positive
+"You're amazing at this",0,english,none,positive
+"Great job on the project",0,english,none,positive
+"I really appreciate you",0,english,none,positive
+"You're so talented",0,english,none,positive
+"This is fantastic work",0,english,none,positive
+"You're a wonderful person",0,english,none,positive
+"I'm grateful for your support",0,english,none,positive
+"You have great ideas",0,english,none,positive
+"This is really helpful",0,english,none,positive
+"You're very kind",0,english,none,positive
+"I love your creativity",0,english,none,positive
+"You're doing excellent work",0,english,none,positive
+"That's a brilliant solution",0,english,none,positive
+"You're very thoughtful",0,english,none,positive
+"I admire your dedication",0,english,none,positive
+"You're such a good friend",0,english,none,positive
+"This made my day better",0,english,none,positive
+"You're very inspiring",0,english,none,positive
+"Thank you so much",0,english,none,positive

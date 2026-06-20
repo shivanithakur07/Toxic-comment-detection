@@ -1,0 +1,161 @@
+# Common Hinglish Toxic/Abusive Words and Phrases
+# Format: word|severity_level|category
+
+# High Severity Abusive Terms
+bc|high|abuse
+mc|high|abuse
+bkl|high|abuse
+mkc|high|abuse
+chutiya|high|abuse
+chutiye|high|abuse
+madarchod|high|abuse
+bhenchod|high|abuse
+randi|high|abuse
+saala|medium|abuse
+saali|medium|abuse
+kutta|medium|abuse
+kutti|medium|abuse
+harami|high|abuse
+kamina|medium|abuse
+gandu|high|abuse
+bhosdike|high|abuse
+lawde|high|abuse
+
+# Hinglish Abbreviations (High Severity)
+mkc|high|abuse
+maa_ki_chut|high|abuse
+maa_ki_choot|high|abuse
+mki|high|abuse
+bkl|high|abuse
+bhen_ka_loda|high|abuse
+bkc|high|abuse
+bhen_ki_chut|high|abuse
+mlc|high|abuse
+maa_ka_loda|high|abuse
+teri_maa|high|abuse
+teri_ma|high|abuse
+bhosda|high|abuse
+bhosadi|high|abuse
+lund|high|abuse
+loda|high|abuse
+gaand|high|abuse
+gand|high|abuse
+
+# English High Severity Terms
+fuck|high|abuse
+fucking|high|abuse
+fucked|high|abuse
+fucker|high|abuse
+motherfucker|high|abuse
+bitch|high|abuse
+bastard|high|abuse
+asshole|high|abuse
+shit|medium|abuse
+damn|low|abuse
+hell|low|abuse
+crap|low|abuse
+piss|medium|abuse
+dickhead|high|abuse
+dumbass|medium|abuse
+retard|high|discrimination
+retarded|high|discrimination
+idiot|medium|abuse
+moron|medium|abuse
+stupid|low|abuse
+
+# Racial Slurs (High Severity)
+nigga|high|racial
+nigger|high|racial
+negro|high|racial
+
+# Sexual/Gender Abuse
+whore|high|sexual
+slut|high|sexual
+prostitute|medium|sexual
+hooker|medium|sexual
+
+# Hate Speech Terms
+nafrat|high|hate
+ghrina|high|hate
+hate|high|hate
+hatred|high|hate
+maar|medium|threat
+marunga|high|threat
+kill|high|threat
+murder|high|threat
+murderer|high|threat
+die|medium|threat
+death|medium|threat
+
+# Discriminatory Terms
+neech|high|discrimination
+ghatiya|medium|discrimination
+jahil|medium|discrimination
+anpadh|medium|discrimination
+ugly|medium|discrimination
+fat|medium|discrimination
+loser|medium|discrimination
+
+# Threat Related
+dhamki|high|threat
+maarunga|high|threat
+tod|medium|threat
+phaad|medium|threat
+beat|medium|threat
+punch|medium|threat
+kick|medium|threat
+
+# Sexual Harassment
+rape|high|sexual
+balatkar|high|sexual
+molest|high|sexual
+
+# Religious/Communal Hate
+katua|high|communal
+bhakt|medium|communal
+librandu|medium|communal
+
+# Mild Abusive (Context Dependent)
+pagal|low|mild
+bewakoof|low|mild
+gadha|low|mild
+ullu|low|mild
+
+# Code-mixed variations
+behen_chod|high|abuse
+mother_chod|high|abuse
+sister_fucker|high|abuse
+bhosdi_ke|high|abuse
+rand_i|high|abuse
+chu_tiya|high|abuse
+ma_dar_chod|high|abuse
+
+# Additional English Toxic Terms
+screw|medium|abuse
+suck|medium|abuse
+sucks|medium|abuse
+sucked|medium|abuse
+prick|high|abuse
+cock|high|sexual
+dick|medium|sexual
+pussy|medium|sexual
+tits|medium|sexual
+boobs|medium|sexual
+sex|low|sexual
+gay|medium|discrimination
+lesbian|medium|discrimination
+fag|high|discrimination
+faggot|high|discrimination
+homo|high|discrimination
+
+# More Hinglish Slang Abbreviations
+bhkl|high|abuse
+bhen_ka_lauda|high|abuse
+tmlb|high|abuse
+teri_maa_ka_bhosda|high|abuse
+tmkb|high|abuse
+teri_maa_ki_chut|high|abuse
+bsdk|high|abuse
+bhen_ke_takke|high|abuse
+chup_bc|high|abuse
+chup_mc|high|abusebhosadike|high|user_added

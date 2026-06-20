@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+env/
+
+# Large model files (exceeds GitHub limits)
+models/*.joblib
+models/*.pkl
+*.h5
+*.pt
+*.safetensors
+models/quick_test/
+
+# Node.js
+frontend/node_modules/
+node_modules/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

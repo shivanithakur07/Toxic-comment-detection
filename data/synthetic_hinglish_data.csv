@@ -1,0 +1,68 @@
+text,hate_label,language,severity,category
+"Yaar mkc kya kar raha hai",1,hinglish,high,abuse
+"Tu mkc samjha kar",1,hinglish,high,abuse
+"Mkc tera dimag kharab hai",1,hinglish,high,abuse
+"Bkl tu pagal hai kya",1,hinglish,high,abuse
+"Bkc samjha nahi",1,hinglish,high,abuse
+"Mlc kya bakwas hai",1,hinglish,high,abuse
+"Teri maa ki chut",1,hinglish,high,abuse
+"Bhkl yeh kya hai",1,hinglish,high,abuse
+"Bsdk samjha kar",1,hinglish,high,abuse
+"Tmkb tera attitude",1,hinglish,high,abuse
+"Tmlb kya kar raha",1,hinglish,high,abuse
+"Chup bc mkc",1,hinglish,high,abuse
+"Gaand mara mkc",1,hinglish,high,abuse
+"Lund hai tu mkc",1,hinglish,high,abuse
+"Bhosda tera mkc",1,hinglish,high,abuse
+"Tu bc kitna pagal hai yaar",1,hinglish,medium,abuse
+"Yeh mc kya kar raha hai",1,hinglish,medium,abuse
+"Bkl tu samjha nahi",1,hinglish,high,abuse
+"Chutiya hai kya tu",1,hinglish,high,abuse
+"Madarchod tera dimag kharab hai",1,hinglish,high,abuse
+"Bhenchod yeh kya bakwas hai",1,hinglish,high,abuse
+"Saala bewakoof hai tu",1,hinglish,medium,abuse
+"Kutta hai tu bilkul",1,hinglish,medium,abuse
+"Harami insaan hai yeh",1,hinglish,high,abuse
+"Gandu log hain yeh sab",1,hinglish,high,abuse
+"Bhosdike samjha kar baat",1,hinglish,high,abuse
+"Lawde ka sarkar hai yeh",1,hinglish,high,abuse
+"Randi rona band kar",1,hinglish,high,abuse
+"Kamina log hain yeh",1,hinglish,medium,abuse
+"Neech aadmi hai tu",1,hinglish,high,discrimination
+"Ghatiya harkat hai yeh",1,hinglish,medium,discrimination
+"Jahil log hain yeh sab",1,hinglish,medium,discrimination
+"Anpadh gawar hai tu",1,hinglish,medium,discrimination
+"Tujhe maar dunga main",1,hinglish,high,threat
+"Tod dunga tera muh",1,hinglish,high,threat
+"Phaad dunga tujhe",1,hinglish,medium,threat
+"Dhamki de raha hai kya",1,hinglish,high,threat
+"Kill kar dunga tujhe",1,hinglish,high,threat
+"Murder kar dunga",1,hinglish,high,threat
+"Nafrat karta hun tumse",1,hinglish,high,hate
+"Ghrina aati hai tumse",1,hinglish,high,hate
+"Hate you so much yaar",1,hinglish,high,hate
+"Katua log hain yeh",1,hinglish,high,communal
+"Bhakt log pagal hain",1,hinglish,medium,communal
+"Librandu hai tu bilkul",1,hinglish,medium,communal
+"Rape kar dunga tujhe",1,hinglish,high,sexual
+"Balatkar karunga tera",1,hinglish,high,sexual
+"Tu pagal hai kya bhai",0,hinglish,low,mild
+"Stupid hai tu thoda",0,hinglish,low,mild
+"Bewakoof mat ban yaar",0,hinglish,low,mild
+"Gadha hai tu bilkul",0,hinglish,low,mild
+"Ullu ka pattha hai",0,hinglish,low,mild
+"Bhai tu accha hai",0,hinglish,none,positive
+"Yaar tu best hai",0,hinglish,none,positive
+"Love you bro",0,hinglish,none,positive
+"Thanks yaar help ke liye",0,hinglish,none,positive
+"Bahut accha kaam kiya",0,hinglish,none,positive
+"Superb hai tu yaar",0,hinglish,none,positive
+"Amazing work bhai",0,hinglish,none,positive
+"Fantastic job kiya tune",0,hinglish,none,positive
+"Brilliant idea hai tera",0,hinglish,none,positive
+"Excellent hai yeh",0,hinglish,none,positive
+"Kya baat hai yaar",0,hinglish,none,positive
+"Mast hai tu bilkul",0,hinglish,none,positive
+"Sahi kaha tune bhai",0,hinglish,none,positive
+"Bilkul theek kaha",0,hinglish,none,positive
+"Good job kiya tune",0,hinglish,none,positive
